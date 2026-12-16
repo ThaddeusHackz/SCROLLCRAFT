@@ -1,17 +1,24 @@
 ![ScrollCraft](wave.svg)
 
-# ScrollCraft
+# ScrollCraft · Scroll-driven storytelling
 
-A JavaScript and CSS toolkit for scroll-driven pages, with a starter template, design notes and an agent skill.
+Build a page where scrolling controls a scene. Start with an HTML template, separate the layers in CSS, then tune the JavaScript motion until it works in both directions.
 
-[Start here](START-HERE.txt) · [Source guide](SOURCE-README.md) · [Agent instructions](SKILL.md) · [License](LICENSE)
+[Start here](START-HERE.txt) · [Source guide](SOURCE-README.md) · [Agent skill](SKILL.md) · [Changelog](CHANGELOG.md) · [MIT](LICENSE)
 
-## Build a first scene
+## Make one transition feel right
 
-1. Read [the template](template.html) alongside [the stylesheet](scrollcraft.css) and [runtime](scrollcraft.js).
-2. Choose one transition. Use [depth](hero-depth.md) to separate layers and [motion feel](feel.md) to tune timing.
-3. Compare touch and wheel input using the [device notes](devices.md) and [verification checklist](verify.md).
+| Step | Open | Change one thing |
+|---|---|---|
+| 1 · Structure | [Template](template.html) | Choose a subject and a background. |
+| 2 · Depth | [CSS](scrollcraft.css) and [hero depth](hero-depth.md) | Adjust how far each layer travels. |
+| 3 · Timing | [Runtime](scrollcraft.js) and [motion notes](feel.md) | Tune the point where the subject settles. |
+| 4 · Verify | [Device notes](devices.md) and [checklist](verify.md) | Compare touch, trackpad and wheel input. |
 
-**A useful test:** scroll halfway through the scene, reverse direction, then resize. Does the subject stay aligned? Include the browser, viewport and input device when reporting a jump.
+## The halfway test
 
-[Asset guide](assets.md) · [World flight](worldflight.md) · [Changelog](CHANGELOG.md)
+Scroll halfway, stop, reverse and resize the viewport. The subject should stay aligned with the text. Then enable reduced motion and check that the page still tells the same story without relying on movement.
+
+If a layer jumps, report the browser, viewport, input device and exact reversal point. A short recording with the scroll bar visible is especially useful.
+
+[Asset preparation](assets.md) · [World flight](worldflight.md) · [Device diagnostics](device-diag.html)
